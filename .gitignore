@@ -1,0 +1,55 @@
+# Build výstupy
+bin/
+obj/
+out/
+
+# Visual Studio / řešení
+.vs/
+*.suo
+*.user
+
+# Test výsledky a dočasné soubory
+TestResults/
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Code coverage (coverlet, opencover, lcov)
+coverage*/
+coverage*.json
+coverage*.xml
+lcov.info
+
+# Logy a diagnostika
+*.log
+*.dmp
+*.etl
+*.diaglog
+diag*.log
+
+# Artefakty z UI testů (ponech jen, co chceš verzovat)
+screenshots/
+Screenshots/
+reports/
+Reports/
+artifacts/
+videos/
+recordings/
+
+# NuGet cache/balíčky mimo řešení
+packages/
+*.nupkg
+*.snupkg
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code (volitelné – pokud nekonfiguruješ v repo)
+.vscode/
+
+# OS drobky
+.DS_Store
+Thumbs.db
